@@ -1,4 +1,3 @@
-Welcome to the mohsen99 wiki!
 # Uninformed Search
 
 # Contents 
